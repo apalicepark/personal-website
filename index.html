@@ -1,112 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light only">
-  <title>alice park</title>
-  <meta name="description" content="data science @ ucsd | product & software">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Alice Park</title>
+<meta name="description" content="Alice (Seoyoung) Park: product manager and engineer studying Data Science and Design at UC San Diego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
-<main class="sheet">
-  <nav class="bar">
-    <a class="name" href="index.html">Alice (Seoyoung) Park 박서영</a>
-    <div class="links"><a href="index.html" class="on">about</a>
-      <a href="experience.html">experience</a>
-      <a href="projects.html">projects</a></div>
+<div class="wrap">
+<header class="site-header">
+  <a class="brand" href="index.html">alice park</a>
+  <nav class="site-nav" aria-label="pages">
+    <a href="experience.html">experiences</a>
+    <a href="projects.html">projects</a>
+    <a href="things-i-love.html">things i love</a>
   </nav>
-
-  <!-- ============ HEADER ============ -->
-  <header class="top">
-    <div>
-      <div class="role">data science @ ucsd | product, software, consumer tech</div>
-      <p class="bio">hi! i'm alice, a data science student @ ucsd minoring in design. i'm interested in the intersection of software and product, especially building consumer tech that helps foster meaningful digital communities and experiences.</p>
-      <p class="bio">outside of tech, i also enjoy playing video games, journaling, & drinking some good coffee!</p>
-    </div>
-    <!-- Put a photo named photo.jpg in this folder. Until then this shows as a grey box. -->
-    <figure class="photo"><img src="photo.jpg" alt="Alice" onerror="this.remove()"></figure>
-  </header>
-
-  <div class="grid">
-
-    <!-- ============ LEFT COLUMN ============ -->
-    <div class="col">
-
-      <section id="about" class="reveal">
-        <h2>About Me</h2>
-        <ul class="lines">
-          <li>Irvine, CA <span class="muted">| San Diego, CA</span></li>
-          <li><a href="mailto:alp028@ucsd.edu">alp028@ucsd.edu</a></li>
-          <li>open to summer 2027 internships <span class="muted">| PM, TPM, SWE</span></li>
-        </ul>
-      </section>
-
-      <section id="education" class="reveal">
-        <h2>Education</h2>
-        <div class="entry">
-          <div class="title">B.S. Data Science</div>
-          <div class="org">University of California, San Diego</div>
-          <div class="when">2025 – 2028</div>
-          <p>Minor in Design | Provost Honors (Fall 2025 - Present)</p>
-        </div>
-      </section>
-
-      <section id="skills" class="reveal">
-        <h2>Skills</h2>
-        <dl class="pairs">
-          <dt>Languages</dt><dd>Python, Java, SQL, TypeScript, JavaScript, HTML/CSS</dd>
-          <dt>Frameworks & Tools</dt><dd>React, Next.js, MongoDB, Git, Streamlit</dd>
-          <dt>Product & Design</dt><dd>PRDs, Roadmaps, Sprints, Figma, Notion, GitHub Issues, User Interviews</dd>
-          <dt>AI & Prototyping</dt><dd>Claude Code, OpenAI Codex, agentic coding, rapid prototyping</dd>
-          <dt>Data & Analytics</dt><dd>pandas, NumPy, GeoPandas, Plotly, Matplotlib, Seaborn</dd>
-        </dl>
-      </section>
-
-      <section id="links" class="reveal">
-        <h2>Links</h2>
-        <ul class="lines">
-          <li><a href="https://www.linkedin.com/in/alice-park-seoyoung">LinkedIn</a></li>
-          <li><a href="https://github.com/apalicepark">GitHub</a></li>
-          <li><a href="files/resume.pdf">Resume</a> <span class="muted">(PDF)</span></li>
-        </ul>
-      </section>
-
-    </div>
+  <div class="site-nav">
+    <a href="files/resume.pdf">resume ↗</a>
+    <a href="contact.html">contact →</a>
   </div>
-
-  <!-- ============ HOW I GOT HERE ============ -->
-  <!-- Each dot on the line is a chapter below. Move a dot with --x / --y (the drawing is 1100 wide, 400 tall). -->
-  <section id="trail" class="trail story reveal">
-    <h2>how i got here</h2>
-    <p class="intro">the short version</p>
-    <div class="map">
-      <svg viewBox="0 0 1100 400" preserveAspectRatio="none" aria-hidden="true">
-        <path pathLength="1" d="M 10 357 C 70 336, 110 371, 140 336 S 160 300, 180 307 S 250 257, 300 236 S 360 271, 420 236 S 470 129, 560 107 S 650 164, 700 143 S 760 64, 840 79 S 920 157, 980 114 S 1050 50, 1095 29"/>
-      </svg>
-      <div class="beat" style="--x:140; --y:336"><span class="yr">2012</span><span class="num">1</span></div>
-      <div class="beat" style="--x:300; --y:236"><span class="yr">2020</span><span class="num">2</span></div>
-      <div class="beat" style="--x:560; --y:107"><span class="yr">2025</span><span class="num">3</span></div>
-      <div class="beat" style="--x:700; --y:143"><span class="yr">2025–26</span><span class="num">4</span></div>
-      <div class="beat" style="--x:840; --y:79"><span class="yr">2026</span><span class="num">5</span></div>
-      <div class="beat" style="--x:980; --y:114"><span class="yr">now</span><span class="num">6</span></div>
+</header>
+<main>
+<section class="hero" id="top">
+  <div class="hero-top">
+    <div class="hero-name">
+      <h1>alice park</h1>
+      <p class="korean" lang="ko">박서영</p>
     </div>
-    <ol class="captions chapters">
-      <li><span class="num">1</span><span><span class="yr">2012</span> my first introduction to tech was seeing my dad play on his playstation vita, which sparked my love for gaming since a young age.</span></li>
-      <li><span class="num">2</span><span><span class="yr">2020</span> in the midst of covid & moving between countries, games turned into communities. i made a lot of my closest friends on discord and twitter communities centered around gaming, which is where i first saw how software can bring people together.</span></li>
-      <li><span class="num">3</span><span><span class="yr">2025</span> left irvine, ca for uc san diego to study data science, unsure of my place within tech.</span></li>
-      <li><span class="num">4</span><span><span class="yr">2025–26</span> in my first year of college, i tried everything: software development for triton software engineering, marketing for ds3's datahacks, mentoring incoming cse students through spis, technical projects, and more. </span></li>
-      <li><span class="num">5</span><span><span class="yr">2026</span> somewhere along the lines: i discovered my passion for product & consumer tech, circling back to the exact moments that sparked my passion for tech! </span></li>
-      <li><span class="num">6</span><span><span class="yr">now</span> now, i'm a product manager for 2 nonprofit organizations with triton software engineering and develop for good, and a product innovation intern building a voice-controlled drone interface with i4ns. building from my experiences, i'm currently working on other cool side projects in consumer tech & the gaming space (which sparked my whole tech journey), excited to grow and learn more!</span></li>
-    </ol>
-  </section>
-
-  <footer>© 2026 Alice Park</footer>
+    <figure class="portrait"><img src="images/me.png" alt="Drawing of Alice" onerror="this.closest('figure').remove()"></figure>
+  </div>
+  <p class="is-a">is a <button type="button" id="role" class="role-switch" aria-live="polite">product manager ↻</button></p>
+  <p class="hint">(tap to switch)</p>
+  <div class="bio">
+    <p>Hi, I’m Alice! 👩‍💻 I’m a Product Manager and Engineer studying Data Science and Design at UC San Diego 🦭, excited about building consumer tech products from the ground up.</p>
+    <p>Having moved 6 times between Seoul, South Korea 🏙️ and Southern California ☀️, I’ve had to rebuild my communities from scratch more than once. In these moments, it was online spaces like Discord servers and Twitter Circles that kept me connected. This is what sparked my interest in building consumer tech that helps people find their communities, no matter where they land. 🫂</p>
+    <p>Outside of tech, I love exploring specialty coffee ☕, gaming with friends, journaling, and obsessively tracking my personal taste 🍽️ across apps like Beli, Backloggd, and <a href="https://www.last.fm">Last.fm</a> (so much so that I’m now building an app, mixlist 📝, to bring them all into one place).</p>
+  </div>
+</section>
+<section id="education" class="section reveal">
+  <div class="section-label"><h2>education</h2></div>
+  <div class="section-body">
+    <article class="entry">
+      <span class="date">2025 – 2028</span>
+      <div class="entry-main">
+        <h3>B.S. Data Science</h3>
+        <p class="org">University of California, San Diego</p>
+        <p class="desc">Minor in Design · Provost Honors (Fall 2025 – present)</p>
+      </div>
+    </article>
+  </div>
+</section>
+<section id="experiences" class="section reveal">
+  <div class="section-label"><h2>experiences</h2><p class="hint">(a few highlights. click a role to see what i did)</p></div>
+  <div class="section-body">
+    <details class="role">
+      <summary><span class="date">Sep 2026 – now</span><span class="role-title"><span class="role-name">Product Innovation Intern</span><span class="org">U.S. Department of War x Innovating for National Security (i4NS)</span></span></summary>
+      <ul class="bullets"><li>Led 15 of 60+ operator and expert interviews on cognitive workload and human-AI interaction in drone missions.</li><li>Distilled 4 recurring pain points into 2 testable hypotheses for a natural-language drone interface.</li><li>Enabled 10 voice-to-flight commands via a Python layer linking LLM protocols to PX4/Gazebo simulations.</li><li>Kept 5 workstreams on track for MVP through weekly progress reports against 10 milestones, flagging 4 blockers.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Jun 2026 – now</span><span class="role-title"><span class="role-name">Product Manager</span><span class="org">Triton Software Engineering</span></span></summary>
+      <ul class="bullets"><li>Scoped a 3-feature MVP replacing a 4 spreadsheet pharmacy workflow for a nonprofit with 40 patients per clinic.</li><li>Prioritized 3 MVP features across 3 user groups and deferred 4 to V2 to secure a Winter 2027 hand-off.</li><li>Replaced insecure screenshot orders with a 3-state request portal that automatically updates stock.</li><li>Cut 1 of 3 data tables by replacing transport records with a location tag, simplifying the build for engineers.</li><li>Defined MVP success with the client as running a 1-day long 40 patient clinic on the platform.</li><li>Promoted from Software Developer to Product Manager in 8 months.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Oct 2026 – now</span><span class="role-title"><span class="role-name">Product Manager</span><span class="org">Develop for Good</span></span></summary>
+      <ul class="bullets"><li>Led 5 designers to build a jazz education nonprofit’s first website, writing the PRD and roadmap for 4 core experiences across 6 pages (donations, bursaries, video portal, events).</li><li>Shaped a mission page to grow bebop’s global reach through user research with 20+ students and 4 educators.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Oct 2026 – now</span><span class="role-title"><span class="role-name">Tech Analyst</span><span class="org">Triton Consulting Group</span></span></summary>
+      <ul class="bullets"><li>Co-led scoping for TCG’s application portal (used by 300+ applicants each application cycle) revamp as 1 of 3 Project Managers.</li><li>Translated a client Statement of Work into prioritized requirements and presented the initial roadmap to 10 analysts.</li><li>Hardened the applicant API in TCG’s application portal by restricting writes to applicant-owned fields, closing data exposure gaps.</li></ul>
+    </details>
+    <a class="more" href="experience.html">all experiences →</a>
+  </div>
+</section>
+<section id="projects" class="section reveal">
+  <div class="section-label"><h2>projects</h2></div>
+  <div class="section-body">
+    <article class="entry">
+      <span class="date">2026</span>
+      <div class="entry-main">
+        <h3><a href="smartroutes.html">SmartRoutes →</a></h3>
+        <p class="org">Python · GeoPandas · Streamlit</p>
+        <p class="desc">Combined Census, GTFS, and CityIQ data into a deployed Streamlit map that flags the San Diego tracts with the largest bus service gaps.</p><p class="links"><a href="https://github.com/apalicepark">github ↗</a></p>
+      </div>
+    </article>
+    <article class="entry">
+      <span class="date">2026</span>
+      <div class="entry-main">
+        <h3>TSE Social Points Tracker</h3>
+        <p class="org">React · Next.js · TypeScript · MongoDB</p>
+        <p class="desc">Shipped a mobile-first social points platform adopted across the whole TSE organization, serving 100+ members, with a team of 7 developers and 6 designers.</p><p class="links"><a href="https://github.com/apalicepark">github ↗</a></p>
+      </div>
+    </article>
+    <a class="more" href="projects.html">all projects →</a>
+  </div>
+</section>
+<section id="skills" class="section reveal">
+  <div class="section-label"><h2>skills</h2></div>
+  <div class="section-body">
+<dl class="skills"><div><dt>languages</dt><dd>Python, Java, SQL, TypeScript, JavaScript, HTML/CSS</dd></div><div><dt>frameworks &amp; tools</dt><dd>React, Next.js, MongoDB, Git, Streamlit</dd></div><div><dt>product &amp; design</dt><dd>PRDs, Roadmaps, Sprints, Figma, Notion, GitHub Issues, User Interviews</dd></div><div><dt>ai &amp; prototyping</dt><dd>Claude Code, OpenAI Codex, agentic coding, rapid prototyping</dd></div><div><dt>data &amp; analytics</dt><dd>pandas, NumPy, GeoPandas, Plotly, Matplotlib, Seaborn</dd></div></dl>
+  </div>
+</section>
+<section id="love" class="section reveal">
+  <div class="section-label"><h2>things i love</h2></div>
+  <div class="section-body">
+<a class="teaser" href="things-i-love.html">coffee, games, journaling &amp; everything i track on beli, backloggd and last.fm →</a>
+  </div>
+</section>
 </main>
-
-<script src="script.js?v=3"></script>
+<footer class="site-footer">
+  <p>© 2026 alice park</p>
+  <p class="footer-links"><a href="mailto:alp028@ucsd.edu">email</a><a href="https://www.linkedin.com/in/alice-park-seoyoung">linkedin ↗</a><a href="https://github.com/apalicepark">github ↗</a><a href="files/resume.pdf">resume ↗</a></p>
+</footer>
+</div>
+<script src="script.js?v=10"></script>
 </body>
 </html>

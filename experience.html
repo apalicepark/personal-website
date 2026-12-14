@@ -1,113 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light only">
-  <title>experience | alice park</title>
-  <meta name="description" content="data science @ ucsd | product & software">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Experiences · Alice Park</title>
+<meta name="description" content="Alice (Seoyoung) Park: product manager and engineer studying Data Science and Design at UC San Diego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
-<main class="sheet">
-  <nav class="bar">
-    <a class="name" href="index.html">Alice (Seoyoung) Park 박서영</a>
-    <div class="links"><a href="index.html">about</a>
-      <a href="experience.html" class="on">experience</a>
-      <a href="projects.html">projects</a></div>
+<div class="wrap">
+<header class="site-header">
+  <a class="brand" href="index.html">alice park</a>
+  <nav class="site-nav" aria-label="pages">
+    <a href="experience.html" aria-current="page">experiences</a>
+    <a href="projects.html">projects</a>
+    <a href="things-i-love.html">things i love</a>
   </nav>
-
-  <div class="grid">
-      <section id="experience">
-        <h2>experience</h2>
-        <div class="filters reveal">
-          <button class="on" data-tag="all">all</button>
-          <button data-tag="product">product</button>
-          <button data-tag="technical">software & data</button>
-          <button data-tag="community">community</button>
-        </div>
-        <!-- data-tags on each entry decides which filters it shows under. -->
-
-        <div class="entry now reveal" data-tags="product technical">
-          <div class="title">Product Innovation Intern</div>
-          <div class="org">U.S. Department of War x Innovating for National Security (i4NS)</div>
-          <div class="when">September 2026 – present</div>
-          <p>Led 15 of 60+ operator and expert interviews on cognitive workload and human-AI interaction in drone missions.</p>
-          <p>Distilled 4 recurring pain points into 2 testable hypotheses for a natural-language drone interface.</p>
-          <p>Enabled 10 voice-to-flight commands via a Python layer linking LLM protocols to PX4/Gazebo simulations.</p>
-          <p>Kept 5 workstreams on track for MVP through weekly progress reports against 10 milestones, flagging 4 blockers.</p>
-        </div>
-
-        <div class="entry now reveal" data-tags="product">
-          <div class="title">Product Manager</div>
-          <div class="org">Triton Software Engineering</div>
-          <div class="when">June 2026 – present</div>
-          <p>Scoped a 3-feature MVP replacing a 4 spreadsheet pharmacy workflow for a nonprofit with 40 patients per clinic.</p>
-          <p>Prioritized 3 MVP features across 3 user groups and deferred 4 to V2 to secure a Winter 2027 hand-off.</p>
-          <p>Replaced insecure screenshot orders with a 3-state request portal that automatically updates stock.</p>
-          <p>Cut 1 of 3 data tables by replacing transport records with a location tag, simplifying the build for engineers.</p>
-          <p>Defined MVP success with the client as running a 1-day long 40 patient clinic on the platform.</p>
-          <p>Promoted from Software Developer to Product Manager in 8 months.</p>
-        </div>
-
-        <div class="entry now reveal" data-tags="product">
-          <div class="title">Product Manager</div>
-          <div class="org">Develop for Good</div>
-          <div class="when">October 2026 – present</div>
-          <p>Led 5 designers to build a jazz education nonprofit’s first website, writing the PRD and roadmap for 4 core experiences across 6 pages (donations, bursaries, video portal, events).</p>
-          <p>Shaped a mission page to grow bebop’s global reach through user research with 20+ students and 4 educators.</p>
-        </div>
-
-        <div class="entry now reveal" data-tags="product technical">
-          <div class="title">Tech Analyst</div>
-          <div class="org">Triton Consulting Group</div>
-          <div class="when">October 2026 – present</div>
-          <p>Co-led scoping for TCG’s application portal (used by 300+ applicants each application cycle) revamp as 1 of 3 Project Managers.</p>
-          <p>Translated a client Statement of Work into prioritized requirements and presented the initial roadmap to 10 analysts.</p>
-          <p>Hardened the applicant API in TCG’s application portal by restricting writes to applicant-owned fields, closing data exposure gaps.</p>
-        </div>
-
-        <div class="entry now reveal" data-tags="community">
-          <div class="title">Operations & Special Projects Assistant</div>
-          <div class="org">The Basement at UC San Diego</div>
-          <div class="when">March 2026 – present</div>
-          <p>Coordinated logistics for 3 startup programs and its events, managing timelines and stakeholder communication across 26 founder teams.</p>
-          <p>Streamlined mentor matching by building a Airtable tracking system, cutting manual scheduling work for 60+ student founders.</p>
-        </div>
-
-
-        <div class="entry reveal" data-tags="community">
-          <div class="title">DataHacks Marketing Lead</div>
-          <div class="org">Data Science Student Society (DS3)</div>
-          <div class="when">October 2025 – June 2026</div>
-          <p>Grew applications 225% YoY (800+) for a 400+ participant, $66K+ hackathon with 20+ sponsors.</p>
-          <p>Led a 10-week social media growth campaign, coordinating weekly content and outreach across 20 teammates.</p>
-        </div>
-
-        <div class="entry reveal" data-tags="community technical">
-          <div class="title">CSE SPIS Academic Mentor</div>
-          <div class="org">UC San Diego, Department of Computer Science & Engineering</div>
-          <div class="when">July 2026 – September 2026</div>
-          <p>Selected as 1 of 16 mentors to mentor 50+ incoming CSE students, tutoring intro programming and full-stack development over 60+ hours.</p>
-          <p>Ran web development walkthrough office hours for mixed-skill students, leading 3 teams to ship a working full-stack app.</p>
-        </div>
-
-        <div class="entry reveal" data-tags="technical">
-          <div class="title">Data Science Student Researcher</div>
-          <div class="org">Halıcıoğlu Data Science Institute, Responsible Data Science Program</div>
-          <div class="when">November 2025 – June 2026</div>
-          <p>Merged SAMHSA mental health facility data (654 CA facilities) with CA DOJ crime data (70 features) to study links between mental healthcare access and violent crime across counties, 2015–2024.</p>
-          <p>Built choropleth maps and time-series in Python (pandas, Plotly) comparing facilities and violent crime per 100K residents, filtering out small counties and outliers for reliable rates.</p>
-        </div>
-      </section>
+  <div class="site-nav">
+    <a href="files/resume.pdf">resume ↗</a>
+    <a href="contact.html">contact →</a>
   </div>
-
-  <footer>© 2026 Alice Park</footer>
+</header>
+<main>
+<section class="page-title"><h1>experiences</h1><p>everywhere i’ve worked, led and helped out. click a role to see what i did.</p></section>
+<section id="all" class="section reveal">
+  <div class="section-label"><h2>all roles</h2></div>
+  <div class="section-body">
+    <details class="role">
+      <summary><span class="date">Sep 2026 – now</span><span class="role-title"><span class="role-name">Product Innovation Intern</span><span class="org">U.S. Department of War x Innovating for National Security (i4NS)</span></span></summary>
+      <ul class="bullets"><li>Led 15 of 60+ operator and expert interviews on cognitive workload and human-AI interaction in drone missions.</li><li>Distilled 4 recurring pain points into 2 testable hypotheses for a natural-language drone interface.</li><li>Enabled 10 voice-to-flight commands via a Python layer linking LLM protocols to PX4/Gazebo simulations.</li><li>Kept 5 workstreams on track for MVP through weekly progress reports against 10 milestones, flagging 4 blockers.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Jun 2026 – now</span><span class="role-title"><span class="role-name">Product Manager</span><span class="org">Triton Software Engineering</span></span></summary>
+      <ul class="bullets"><li>Scoped a 3-feature MVP replacing a 4 spreadsheet pharmacy workflow for a nonprofit with 40 patients per clinic.</li><li>Prioritized 3 MVP features across 3 user groups and deferred 4 to V2 to secure a Winter 2027 hand-off.</li><li>Replaced insecure screenshot orders with a 3-state request portal that automatically updates stock.</li><li>Cut 1 of 3 data tables by replacing transport records with a location tag, simplifying the build for engineers.</li><li>Defined MVP success with the client as running a 1-day long 40 patient clinic on the platform.</li><li>Promoted from Software Developer to Product Manager in 8 months.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Oct 2026 – now</span><span class="role-title"><span class="role-name">Product Manager</span><span class="org">Develop for Good</span></span></summary>
+      <ul class="bullets"><li>Led 5 designers to build a jazz education nonprofit’s first website, writing the PRD and roadmap for 4 core experiences across 6 pages (donations, bursaries, video portal, events).</li><li>Shaped a mission page to grow bebop’s global reach through user research with 20+ students and 4 educators.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Oct 2026 – now</span><span class="role-title"><span class="role-name">Tech Analyst</span><span class="org">Triton Consulting Group</span></span></summary>
+      <ul class="bullets"><li>Co-led scoping for TCG’s application portal (used by 300+ applicants each application cycle) revamp as 1 of 3 Project Managers.</li><li>Translated a client Statement of Work into prioritized requirements and presented the initial roadmap to 10 analysts.</li><li>Hardened the applicant API in TCG’s application portal by restricting writes to applicant-owned fields, closing data exposure gaps.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Mar 2026 – now</span><span class="role-title"><span class="role-name">Operations &amp; Special Projects Assistant</span><span class="org">The Basement at UC San Diego</span></span></summary>
+      <ul class="bullets"><li>Coordinated logistics for 3 startup programs and its events, managing timelines and stakeholder communication across 26 founder teams.</li><li>Streamlined mentor matching by building a Airtable tracking system, cutting manual scheduling work for 60+ student founders.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Jul – Sep 2026</span><span class="role-title"><span class="role-name">CSE SPIS Academic Mentor</span><span class="org">UC San Diego, Department of Computer Science &amp; Engineering</span></span></summary>
+      <ul class="bullets"><li>Selected as 1 of 16 mentors to mentor 50+ incoming CSE students, tutoring intro programming and full-stack development over 60+ hours.</li><li>Ran web development walkthrough office hours for mixed-skill students, leading 3 teams to ship a working full-stack app.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Oct 2025 – Jun 2026</span><span class="role-title"><span class="role-name">DataHacks Marketing Lead</span><span class="org">Data Science Student Society (DS3)</span></span></summary>
+      <ul class="bullets"><li>Grew applications 225% YoY (800+) for a 400+ participant, $66K+ hackathon with 20+ sponsors.</li><li>Led a 10-week social media growth campaign, coordinating weekly content and outreach across 20 teammates.</li></ul>
+    </details>
+    <details class="role">
+      <summary><span class="date">Nov 2025 – Jun 2026</span><span class="role-title"><span class="role-name">Data Science Student Researcher</span><span class="org">Halıcıoğlu Data Science Institute, Responsible Data Science Program</span></span></summary>
+      <ul class="bullets"><li>Merged SAMHSA mental health facility data (654 CA facilities) with CA DOJ crime data (70 features) to study links between mental healthcare access and violent crime across counties, 2015–2024.</li><li>Built choropleth maps and time-series in Python (pandas, Plotly) comparing facilities and violent crime per 100K residents, filtering out small counties and outliers for reliable rates.</li></ul>
+    </details>
+  </div>
+</section>
 </main>
-
-<script src="script.js?v=3"></script>
+<footer class="site-footer">
+  <p>© 2026 alice park</p>
+  <p class="footer-links"><a href="mailto:alp028@ucsd.edu">email</a><a href="https://www.linkedin.com/in/alice-park-seoyoung">linkedin ↗</a><a href="https://github.com/apalicepark">github ↗</a><a href="files/resume.pdf">resume ↗</a></p>
+</footer>
+</div>
+<script src="script.js?v=10"></script>
 </body>
 </html>

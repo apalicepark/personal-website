@@ -1,28 +1,45 @@
+document.documentElement.classList.add("js");
+
 // 1) fade sections in as they scroll into view
 const io = new IntersectionObserver((items) => {
-  items.forEach((i) => { if (i.isIntersecting) { i.target.classList.add("in"); io.unobserve(i.target); } });
+  items.forEach((i) => {
+    if (i.isIntersecting) { i.target.classList.add("in"); io.unobserve(i.target); }
+  });
 }, { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
-// 2) filter chips: each .filters row filters the .entry blocks in its own section
-document.querySelectorAll(".filters").forEach((row) => {
-  const chips = row.querySelectorAll("button");
-  const entries = row.closest("section").querySelectorAll(".entry");
-  chips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      chips.forEach((c) => c.classList.remove("on"));
-      chip.classList.add("on");
-      const tag = chip.dataset.tag;
-      entries.forEach((e) => e.classList.toggle("hide", tag !== "all" && !(e.dataset.tags || "").split(" ").includes(tag)));
-    });
+// 2) "is a ___" line: click to cycle through descriptions
+const roleBtn = document.getElementById("role");
+if (roleBtn) {
+  const roles = ["product manager", "data science student", "gamer", "cafe reviewer on beli", "journaler"];
+  let i = 0;
+  roleBtn.addEventListener("click", () => {
+    i = (i + 1) % roles.length;
+    roleBtn.textContent = roles[i] + " ↻";
   });
-});
+}
 
-// 3) highlight the nav link for the section you're reading
-const links = document.querySelectorAll(".nav ul a");
-const spy = new IntersectionObserver((items) => {
-  items.forEach((i) => {
-    if (i.isIntersecting) links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + i.target.id));
+// 3) things i love: a note that follows the cursor over each photo
+const tip = document.getElementById("tooltip");
+if (tip) {
+  const place = (x, y) => {
+    const maxX = window.innerWidth - tip.offsetWidth - 12;
+    const maxY = window.innerHeight - tip.offsetHeight - 12;
+    tip.style.left = Math.min(x + 18, maxX) + "px";
+    tip.style.top = Math.min(y + 18, maxY) + "px";
+  };
+  document.querySelectorAll(".love-pic").forEach((pic) => {
+    const show = () => { tip.textContent = pic.dataset.note; tip.hidden = false; };
+    pic.addEventListener("mouseenter", show);
+    pic.addEventListener("mousemove", (e) => place(e.clientX, e.clientY));
+    pic.addEventListener("mouseleave", () => { tip.hidden = true; });
+    // taps and keyboard: show the note just inside the photo
+    pic.addEventListener("click", (e) => { show(); place(e.clientX, e.clientY); });
+    pic.addEventListener("focus", () => {
+      show();
+      const r = pic.getBoundingClientRect();
+      place(r.left, r.bottom - 80);
+    });
+    pic.addEventListener("blur", () => { tip.hidden = true; });
   });
-}, { rootMargin: "-40% 0px -55% 0px" });
-document.querySelectorAll("section[id]").forEach((s) => spy.observe(s));
+}

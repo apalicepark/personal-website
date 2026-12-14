@@ -2,21 +2,20 @@
 
 live at https://apalicepark.github.io/personal-website/
 
-
 ## build
 
-plain HTML/CSS with a little JavaScript
-
-design inspired by swiss-style print resumes
+plain HTML, CSS and a little JavaScript, set in Geist. GitHub Pages serves it straight from `main`.
 
 ## files
 
-- `index.html` home page: bio, education, skills, links
-- `experience.html` & `projects.html` one page each
-- `style.css` layout & styling
-- `script.js` fades sections in as you scroll & runs the project filters
+- `index.html` home: bio, education, a few experiences, projects, skills
+- `experience.html`, `projects.html`, `smartroutes.html`, `things-i-love.html`, `contact.html` one page each
+- `style.css` layout and styling
+- `script.js` scroll fade-in, the "is a ___" switcher, and the hover notes on things i love
+- `images/` photos: `me.png` (self-portrait), `love-01.jpg` to `love-06.jpg`, project covers
+- `files/resume.pdf` resume
 
-## Running it locally
+## running it locally
 
 ```bash
 git clone https://github.com/apalicepark/personal-website.git
@@ -24,4 +23,4 @@ cd personal-website
 python3 -m http.server
 ```
 
-then, open http://localhost:8000
+then open http://localhost:8000

@@ -20,7 +20,7 @@ plain HTML, CSS and a little JavaScript, set in Geist. GitHub Pages serves it st
 ```bash
 git clone https://github.com/apalicepark/personal-website.git
 cd personal-website
-python3 -m http.server
+npx serve
 ```
 
-then open http://localhost:8000
+then open the address it prints. links leave off `.html` (GitHub Pages handles that), so use `npx serve`, which does the same; `python3 -m http.server` won't.

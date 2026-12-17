@@ -51,7 +51,7 @@ if (row) {
   const LABELS = { product: "product", software: "software & data", community: "community" };
   const roles = [...document.querySelectorAll("details.role[data-tags]")];
   const statusEl = document.getElementById("folder-status");
-  const defaultStatus = statusEl.textContent;
+  const defaultStatus = statusEl ? statusEl.textContent : "";
   const label = document.querySelector("#all .section-label h2");
   const defaultLabel = label ? label.textContent : "";
   const has = (r, id) => r.dataset.tags.split(" ").includes(id);
@@ -68,6 +68,7 @@ if (row) {
     });
     roles.forEach((r) => r.classList.toggle("hide", !!active && !has(r, active)));
     if (label) label.textContent = active ? LABELS[active] : defaultLabel;
+    if (!statusEl) return;
     if (active) {
       const n = roles.filter((r) => has(r, active)).length;
       statusEl.textContent = "showing " + n + " " + LABELS[active] + " roles · ";

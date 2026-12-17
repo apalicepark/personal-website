@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <div class="wrap">
@@ -26,32 +26,109 @@
   </div>
 </header>
 <main>
-<p class="back"><a href="projects">← all projects</a></p><section class="page-title tight"><h1>SmartRoutes</h1><p>Combined Census, GTFS, and CityIQ data into a deployed Streamlit map that flags the San Diego tracts with the largest bus service gaps.</p></section><div class="case-top"><dl class="facts"><div><dt>year</dt><dd>2026</dd></div><div><dt>role</dt><dd>[your role]</dd></div><div><dt>team</dt><dd>[team size]</dd></div><div><dt>stack</dt><dd>Python, GeoPandas, Streamlit</dd></div></dl><p class="links"><a href="https://github.com/apalicepark">github ↗</a></p><div class="photo wide"><img src="images/smartroutes.jpg" alt="Screenshot of the SmartRoutes map" onerror="this.remove()"></div></div><section id="problem" class="section reveal">
-  <div class="section-label"><h2>the problem</h2></div>
-  <div class="section-body">
-<p class="prose">[What was hard about getting around San Diego by bus, and why it mattered? One short paragraph.]</p>
+
+  <!--
+    how to edit this page:
+    - each section below is marked with a ==== BANNER ====
+    - write text between <p class="prose"> and </p>
+    - want another paragraph? copy a whole <p class="prose"> ... </p> block
+    - anything in [brackets] is still a blank to fill in
+  -->
+
+  <p class="back"><a href="projects">← all projects</a></p>
+
+  <!-- ============ TITLE + ONE-LINE SUMMARY ============ -->
+  <section class="page-title tight">
+    <h1>SmartRoutes</h1>
+    <p>A public map of where San Diego's buses don't keep up with demand, built from census, jobs, pedestrian and MTS transit data.</p>
+  </section>
+
+  <!-- ============ QUICK FACTS, LINKS, SCREENSHOT ============ -->
+  <div class="case-top">
+
+    <dl class="facts">
+      <div><dt>year</dt> <dd>spring 2026 · DS3 quarterly projects</dd></div>
+      <div><dt>role</dt> <dd>built and deployed the dashboard</dd></div>
+      <div><dt>team</dt> <dd>4 students + 1 mentor</dd></div>
+      <div><dt>stack</dt> <dd>Python, GeoPandas, scikit-learn, Folium, Streamlit</dd></div>
+    </dl>
+
+    <p class="links">
+      <a href="https://smartroutesdash.streamlit.app">live app ↗</a>
+      <a href="https://github.com/apalicepark">github ↗</a>
+    </p>
+
+    <!-- screenshot: put the image in the images/ folder and match the file name -->
+    <div class="photo shot">
+      <img alt="SmartRoutes dashboard showing underserved San Diego zones based on income, with zones ranked by mean gap" onerror="this.remove()" src="images/smartroutes.jpg"/>
+    </div>
+
   </div>
-</section><section id="users" class="section reveal">
-  <div class="section-label"><h2>who it’s for</h2></div>
-  <div class="section-body">
-<p class="prose">[Who uses the map: riders, city planners, MTS? What did they need from it?]</p>
-  </div>
-</section><section id="built" class="section reveal">
-  <div class="section-label"><h2>what i built</h2></div>
-  <div class="section-body">
-<p class="prose">Combined Census, GTFS, and CityIQ data into a deployed Streamlit map that flags the San Diego tracts with the largest bus service gaps.</p><p class="prose">[How the data came together and what someone sees when they open the map.]</p>
-  </div>
-</section><section id="numbers" class="section reveal">
-  <div class="section-label"><h2>by the numbers</h2></div>
-  <div class="section-body">
-<dl class="numbers"><div><dt>[number]</dt><dd>[e.g. tracts analyzed]</dd></div><div><dt>[number]</dt><dd>[e.g. routes or stops covered]</dd></div><div><dt>[number]</dt><dd>[e.g. underserved tracts flagged]</dd></div></dl>
-  </div>
-</section><section id="learned" class="section reveal">
-  <div class="section-label"><h2>what i learned</h2></div>
-  <div class="section-body">
-<p class="prose">[One or two honest takeaways, about the data, the users or the decisions.]</p>
-  </div>
-</section>
+
+  <!-- ============ THE PROBLEM ============ -->
+  <section id="problem" class="section reveal">
+    <div class="section-label"><h2>the problem</h2></div>
+    <div class="section-body">
+      <p class="prose">
+        Does MTS bus service actually match where people live, work and walk? Some high-need parts of San Diego get far fewer stops than others, but a route map won't show you that. We wanted to find those gaps with data and put them somewhere anyone could look.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ WHO IT'S FOR ============ -->
+  <section id="users" class="section reveal">
+    <div class="section-label"><h2>who it’s for</h2></div>
+    <div class="section-body">
+      <p class="prose">
+        Transit planners and other non-technical stakeholders who want to know where new service would help most, without running a notebook to find out.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I BUILT ============ -->
+  <section id="built" class="section reveal">
+    <div class="section-label"><h2>what i built</h2></div>
+    <div class="section-body">
+      <p class="prose">
+        We merged four public datasets (census population and income, LEHD jobs, CityIQ pedestrian counts and the MTS GTFS feed) into one table per census tract. Population and jobs became a demand score, which we compared against how many bus stops each tract actually has. Tracts with high demand and almost no stops were clustered into underserved zones.
+      </p>
+
+      <p class="prose">
+        My part was the dashboard: a Streamlit app with three tabs (a pedestrian heatmap, and underserved zones by income and by density), deployed on Streamlit Community Cloud so anyone can explore the maps in a browser.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ BY THE NUMBERS ============ -->
+  <section id="numbers" class="section reveal">
+    <div class="section-label"><h2>by the numbers</h2></div>
+    <div class="section-body">
+      <dl class="numbers">
+        <div>
+          <dt>628</dt>
+          <dd>census tracts analyzed</dd>
+        </div>
+        <div>
+          <dt>4</dt>
+          <dd>public datasets combined</dd>
+        </div>
+        <div>
+          <dt>2</dt>
+          <dd>priority zones, both in the South Bay</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I LEARNED ============ -->
+  <section id="learned" class="section reveal">
+    <div class="section-label"><h2>what i learned</h2></div>
+    <div class="section-body">
+      <p class="prose">
+        The data we planned around didn't hold up. CityIQ's pedestrian counts were too sparse to cover the county, so we used jobs as a stand-in for foot traffic instead. And a finding only matters if people can see it: moving from notebooks to a live app is what turned this into something a planner could actually use.
+      </p>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <p>© 2026 alice park</p>

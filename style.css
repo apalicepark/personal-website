@@ -107,6 +107,8 @@ h3 { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.35; }
 .facts dt { color: var(--muted); }
 .facts dd { margin: 4px 0 0; }
 .wide { height: 400px; }
+.shot { border: 1px solid var(--line); }
+.shot img { height: auto; display: block; }
 .numbers { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px 32px; }
 .numbers dt { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
 .numbers dd { margin: 6px 0 0; font-size: 13px; color: var(--muted); }

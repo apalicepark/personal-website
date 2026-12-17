@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <div class="wrap">
@@ -26,27 +26,53 @@
   </div>
 </header>
 <main>
-<section class="page-title"><h1>projects</h1></section>
-<section class="cards">
-  <article class="card reveal">
-    <div class="photo cover"><img src="images/smartroutes.jpg" alt="" onerror="this.remove()"></div>
-    <div class="card-head"><h3><a href="smartroutes">SmartRoutes →</a></h3><span class="date">2026</span></div>
-    <p class="org">Python, GeoPandas, Streamlit</p>
-    <p class="desc">Combined Census, GTFS, and CityIQ data into a deployed Streamlit map that flags the San Diego tracts with the largest bus service gaps.</p>
-  </article>
-  <article class="card reveal">
-    <div class="photo cover"><img src="images/tse-social-points-tracker.jpg" alt="" onerror="this.remove()"></div>
-    <div class="card-head"><h3><a href="tse-social-points">TSE Social Points Tracker →</a></h3><span class="date">2026</span></div>
-    <p class="org">React, Next.js, TypeScript, MongoDB</p>
-    <p class="desc">Shipped a mobile-first social points platform adopted across the whole TSE organization, serving 100+ members, with a team of 7 developers and 6 designers.</p>
-  </article>
-  <article class="card reveal">
-    <div class="photo cover"><img src="images/mixlist.jpg" alt="" onerror="this.remove()"></div>
-    <div class="card-head"><h3>mixlist</h3><span class="date">now</span></div>
-    <p class="org">[stack] · <span class="tag">in progress</span></p>
-    <p class="desc">An app that simplifies taste tracking, itineraries, and your day-to-day with dynamic lists that fits your everyday needs.</p>
-  </article>
-</section>
+
+  <!-- each project is one <article class="card"> block. copy a whole block to add a project. -->
+
+  <section class="page-title"><h1>projects</h1></section>
+
+  <section class="cards">
+
+    <!-- ---------- SmartRoutes ---------- -->
+    <article class="card reveal">
+      <div class="photo cover"><img alt="" onerror="this.remove()" src="images/smartroutes.jpg" style="object-position: top left"/></div>
+      <div class="card-head">
+        <h3><a href="smartroutes">SmartRoutes →</a></h3>
+        <span class="date">2026</span>
+      </div>
+      <p class="org">Python, GeoPandas, scikit-learn, Streamlit</p>
+      <p class="desc">
+        Combined census, jobs, pedestrian and MTS transit data into a deployed Streamlit map that flags where San Diego's buses don't keep up with demand.
+      </p>
+    </article>
+
+    <!-- ---------- TSE Social Points Tracker ---------- -->
+    <article class="card reveal">
+      <div class="photo cover"><img alt="" onerror="this.remove()" src="images/tse-social-points-tracker.jpg"/></div>
+      <div class="card-head">
+        <h3><a href="tse-social-points">TSE Social Points Tracker →</a></h3>
+        <span class="date">2026</span>
+      </div>
+      <p class="org">React, Next.js, TypeScript, MongoDB</p>
+      <p class="desc">
+        Shipped a mobile-first social points platform adopted across the whole TSE organization, serving 100+ members, with a team of 7 developers and 6 designers.
+      </p>
+    </article>
+
+    <!-- ---------- mixlist ---------- -->
+    <article class="card reveal">
+      <div class="photo cover"><img alt="" onerror="this.remove()" src="images/mixlist.jpg"/></div>
+      <div class="card-head">
+        <h3>mixlist</h3>
+        <span class="date">now</span>
+      </div>
+      <p class="org">[stack] · <span class="tag">in progress</span></p>
+      <p class="desc">
+        An app that simplifies taste tracking, itineraries, and your day-to-day with dynamic lists that fits your everyday needs.
+      </p>
+    </article>
+
+  </section>
 </main>
 <footer class="site-footer">
   <p>© 2026 alice park</p>

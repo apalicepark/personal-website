@@ -48,6 +48,7 @@ if (tip) {
 const row = document.getElementById("folder-row");
 if (row) {
   const CATS = ["product", "software", "community"];
+  const LABELS = { product: "product", software: "software & data", community: "community" };
   const roles = [...document.querySelectorAll("details.role[data-tags]")];
   const statusEl = document.getElementById("folder-status");
   const defaultStatus = statusEl.textContent;
@@ -66,10 +67,10 @@ if (row) {
       w.querySelector(".folder-btn").setAttribute("aria-pressed", on);
     });
     roles.forEach((r) => r.classList.toggle("hide", !!active && !has(r, active)));
-    if (label) label.textContent = active || defaultLabel;
+    if (label) label.textContent = active ? LABELS[active] : defaultLabel;
     if (active) {
       const n = roles.filter((r) => has(r, active)).length;
-      statusEl.textContent = "showing " + n + " " + active + " roles · ";
+      statusEl.textContent = "showing " + n + " " + LABELS[active] + " roles · ";
       const reset = document.createElement("button");
       reset.type = "button";
       reset.textContent = "show all";
@@ -91,10 +92,10 @@ if (row) {
     btn.type = "button";
     btn.className = "folder-btn";
     btn.setAttribute("aria-pressed", "false");
-    btn.setAttribute("aria-label", id + " folder, " + members.length + " roles");
+    btn.setAttribute("aria-label", LABELS[id] + " folder, " + members.length + " roles");
     btn.innerHTML = '<span class="folder">' + FOLDER_SVG + '<span class="papers"></span><span class="f-front"></span></span>' +
       '<span class="f-name" data-tag="' + id + '"><span class="dot"></span><span class="f-label"></span></span><span class="f-count"></span>';
-    btn.querySelector(".f-label").textContent = id;
+    btn.querySelector(".f-label").textContent = LABELS[id];
     btn.querySelector(".f-count").textContent = members.length + " items";
     const papers = btn.querySelector(".papers");
     members.slice(0, 4).forEach((m) => {

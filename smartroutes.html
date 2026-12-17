@@ -40,15 +40,15 @@
   <div class="case-top">
 
     <dl class="facts">
-      <div><dt>year</dt> <dd>spring 2026 · DS3 quarterly projects</dd></div>
-      <div><dt>role</dt> <dd>built and deployed the dashboard</dd></div>
+      <div><dt>year</dt> <dd>spring 2026, DS3 quarterly projects</dd></div>
+      <div><dt>role</dt> <dd>product and data</dd></div>
       <div><dt>team</dt> <dd>4 students + 1 mentor</dd></div>
       <div><dt>stack</dt> <dd>Python, GeoPandas, scikit-learn, Folium, Streamlit</dd></div>
     </dl>
 
     <p class="links">
       <a href="https://smartroutesdash.streamlit.app">live app ↗</a>
-      <a href="https://github.com/apalicepark">github ↗</a>
+      <a href="https://github.com/Dhrutube/SmartRoutes">github ↗</a>
     </p>
 
     <!-- screenshot: put the image in the images/ folder and match the file name -->
@@ -63,7 +63,7 @@
     <div class="section-label"><h2>the problem</h2></div>
     <div class="section-body">
       <p class="prose">
-        Does MTS bus service actually match where people live, work and walk? Some high-need parts of San Diego get far fewer stops than others, but a route map won't show you that. We wanted to find those gaps with data and put them somewhere anyone could look.
+        Does MTS bus service actually match where people live, work and walk? Some high-need parts of San Diego get far fewer stops than others, however a route map won't show you that. We wanted to find those gaps with data and put them somewhere anyone could look.
       </p>
     </div>
   </section>
@@ -73,7 +73,7 @@
     <div class="section-label"><h2>who it’s for</h2></div>
     <div class="section-body">
       <p class="prose">
-        Transit planners and other non-technical stakeholders who want to know where new service would help most, without running a notebook to find out.
+        Transit planners and other non-technical stakeholders who wants to know where new service would help most, without running a notebook to find out.
       </p>
     </div>
   </section>
@@ -83,11 +83,11 @@
     <div class="section-label"><h2>what i built</h2></div>
     <div class="section-body">
       <p class="prose">
-        We merged four public datasets (census population and income, LEHD jobs, CityIQ pedestrian counts and the MTS GTFS feed) into one table per census tract. Population and jobs became a demand score, which we compared against how many bus stops each tract actually has. Tracts with high demand and almost no stops were clustered into underserved zones.
+        We merged 4 public datasets (census population and income, LEHD jobs, CityIQ pedestrian counts and the MTS GTFS feed) into one table per census tract. Population and jobs became a demand score, which we compared against how many bus stops each tract actually has. Tracts with high demand and almost no stops were clustered into underserved zones.
       </p>
 
       <p class="prose">
-        My part was the dashboard: a Streamlit app with three tabs (a pedestrian heatmap, and underserved zones by income and by density), deployed on Streamlit Community Cloud so anyone can explore the maps in a browser.
+        My part was the EDA with the public datasets to discover what factors and variables actually matter when looking into underservered traffic zones in our community, as well as the dashboard: a Streamlit app with three tabs (a pedestrian heatmap, and underserved zones by income and by density), deployed on Streamlit Community Cloud so anyone can explore the maps in a browser.
       </p>
     </div>
   </section>
@@ -118,7 +118,7 @@
     <div class="section-label"><h2>what i learned</h2></div>
     <div class="section-body">
       <p class="prose">
-        The data we planned around didn't hold up. CityIQ's pedestrian counts were too sparse to cover the county, so we used jobs as a stand-in for foot traffic instead. And a finding only matters if people can see it: moving from notebooks to a live app is what turned this into something a planner could actually use.
+        The data we planned around didn't hold up. CityIQ's pedestrian counts were too sparse to cover the county, so we used jobs as a stand-in for foot traffic instead. And a finding only matters if people can see it: moving from notebooks to a simple and intuitive live app is what turned this into something a planner could actually use.
       </p>
     </div>
   </section>

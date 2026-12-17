@@ -43,3 +43,71 @@ if (tip) {
     pic.addEventListener("blur", () => { tip.hidden = true; });
   });
 }
+
+// 4) experiences: mac-style folders that group roles by tag
+const row = document.getElementById("folder-row");
+if (row) {
+  const CATS = ["product", "software", "community"];
+  const roles = [...document.querySelectorAll("details.role[data-tags]")];
+  const statusEl = document.getElementById("folder-status");
+  const defaultStatus = statusEl.textContent;
+  const label = document.querySelector("#all .section-label h2");
+  const defaultLabel = label ? label.textContent : "";
+  const has = (r, id) => r.dataset.tags.split(" ").includes(id);
+  let active = null;
+  const wraps = {};
+
+  const setActive = (id) => {
+    active = active === id ? null : id;
+    Object.entries(wraps).forEach(([cat, w]) => {
+      const on = cat === active;
+      w.classList.toggle("on", on);
+      w.querySelector(".folder-btn").classList.toggle("on", on);
+      w.querySelector(".folder-btn").setAttribute("aria-pressed", on);
+    });
+    roles.forEach((r) => r.classList.toggle("hide", !!active && !has(r, active)));
+    if (label) label.textContent = active || defaultLabel;
+    if (active) {
+      const n = roles.filter((r) => has(r, active)).length;
+      statusEl.textContent = "showing " + n + " " + active + " roles · ";
+      const reset = document.createElement("button");
+      reset.type = "button";
+      reset.textContent = "show all";
+      reset.addEventListener("click", () => setActive(active));
+      statusEl.appendChild(reset);
+    } else {
+      statusEl.textContent = defaultStatus;
+    }
+  };
+
+  const FOLDER_SVG = '<svg class="f-back" width="104" height="82" viewBox="0 0 104 82" aria-hidden="true"><defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FB0EE"/><stop offset="1" stop-color="#3D93DB"/></linearGradient></defs><path d="M6 4h30c3 0 5 1 7 3l5 5h50c3 0 6 3 6 6v58c0 3-3 6-6 6H6c-3 0-6-3-6-6V10c0-3 3-6 6-6z" fill="url(#fb)"/></svg>';
+
+  CATS.forEach((id) => {
+    const members = roles.filter((r) => has(r, id));
+    if (!members.length) return;
+    const wrap = document.createElement("div");
+    wrap.className = "folder-wrap";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "folder-btn";
+    btn.setAttribute("aria-pressed", "false");
+    btn.setAttribute("aria-label", id + " folder, " + members.length + " roles");
+    btn.innerHTML = '<span class="folder">' + FOLDER_SVG + '<span class="papers"></span><span class="f-front"></span></span>' +
+      '<span class="f-name" data-tag="' + id + '"><span class="dot"></span><span class="f-label"></span></span><span class="f-count"></span>';
+    btn.querySelector(".f-label").textContent = id;
+    btn.querySelector(".f-count").textContent = members.length + " items";
+    const papers = btn.querySelector(".papers");
+    members.slice(0, 4).forEach((m) => {
+      const p = document.createElement("span");
+      p.className = "paper";
+      p.textContent = m.dataset.short;
+      papers.appendChild(p);
+    });
+    btn.addEventListener("click", () => setActive(id));
+    const open = document.createElement("span"); open.className = "paren"; open.setAttribute("aria-hidden", "true"); open.textContent = "(";
+    const close = document.createElement("span"); close.className = "paren"; close.setAttribute("aria-hidden", "true"); close.textContent = ")";
+    wrap.append(open, btn, close);
+    row.appendChild(wrap);
+    wraps[id] = wrap;
+  });
+}

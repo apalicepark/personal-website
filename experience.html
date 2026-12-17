@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
 <div class="wrap">
@@ -27,13 +27,17 @@
 </header>
 <main>
 <section class="page-title"><h1>experiences</h1><p>click a role to learn more!</p></section>
+<section class="folders reveal" aria-label="Roles grouped by category">
+  <div class="folder-row" id="folder-row"></div>
+  <p class="folder-status" id="folder-status" aria-live="polite">hover a folder to peek inside, click to open it.</p>
+</section>
 <section id="all" class="section reveal">
   <div class="section-label"><h2>all roles</h2></div>
   <div class="section-body">
 
     <!-- ROLE: TSE PM-->
-    <details class="role">
-      <summary><span class="date">jun 2026 – present</span><span class="role-title"><span class="role-name">Product Manager</span><span class="org">Triton Software Engineering (TSE)</span></span></summary>
+    <details class="role" data-short="TSE" data-tags="product">
+      <summary><span class="date">jun 2026 – present</span><span class="role-title"><span class="role-name">Product Manager</span><span class="org">Triton Software Engineering (TSE)</span><span class="tags"><span class="ftag" data-tag="product"><span class="dot"></span>product</span></span></span></summary>
       <ul class="bullets">
         <li>Scoped a 3-feature MVP to replace 4 pharmacy spreadsheets for a 40-patient health nonprofit, deferring 4 features to V2 after interviewing clinic staff to secure a Winter 2027 hand-off.</li>
         <li>Replaced screenshot medication orders with a 3-state request portal that updates stock in real-time.</li>
@@ -44,11 +48,11 @@
     </details>
 
     <!-- ROLE: I4NS -->
-    <details class="role">
+    <details class="role" data-short="i4NS" data-tags="product software">
       <summary>
         <span class="date">sep – dec 2026</span>
         <span class="role-title"><span class="role-name">Product Innovation Intern</span>
-        <span class="org">United States Department of War, Innovating for National Security (i4NS)</span></span></summary>
+        <span class="org">United States Department of War, Innovating for National Security (i4NS)</span><span class="tags"><span class="ftag" data-tag="product"><span class="dot"></span>product</span><span class="ftag" data-tag="software"><span class="dot"></span>software</span></span></span></summary>
       <ul class="bullets">
         <li>Led 15 of 60+ customer discovery interviews on cognitive workload and human-AI interaction in drone missions.</li>
         <li>Synthesized 60+ operator interviews into 4 pain points and 2 hypotheses that scoped the team’s drone MVP.</li>
@@ -58,11 +62,11 @@
     </details>
 
     <!-- ROLE: DFG-->
-    <details class="role">
+    <details class="role" data-short="DfG" data-tags="product">
       <summary>
         <span class="date">oct 2026 – present</span>
         <span class="role-title"><span class="role-name">Product Manager</span>
-        <span class="org">Develop for Good</span></span></summary>
+        <span class="org">Develop for Good</span><span class="tags"><span class="ftag" data-tag="product"><span class="dot"></span>product</span></span></span></summary>
       <ul class="bullets">
         <li>Wrote the PRD and roadmap for The Bebop Workshop Institute, a jazz nonprofit’s first website, leading 5 designers across 4 core experiences.</li>
         <li>Ran user research with 20+ students and 4 educators that reprioritized the site around young audiences.</li>
@@ -70,22 +74,22 @@
     </details>
 
     <!-- DSC TUTOR -->
-     <details class="role">
+     <details class="role" data-short="DSC 20" data-tags="software community">
       <summary>
         <span class="date">incoming jan 2027</span>
         <span class="role-title"><span class="role-name">Instructional Assistant</span>
-        <span class="org">Halıcıoğlu Data Science Institute, UC San Diego</span></span></summary>
+        <span class="org">Halıcıoğlu Data Science Institute, UC San Diego</span><span class="tags"><span class="ftag" data-tag="software"><span class="dot"></span>software</span><span class="ftag" data-tag="community"><span class="dot"></span>community</span></span></span></summary>
         <ul class="bullets">
             <li>Incoming Tutor for DSC 20: Programming and Data Structures of Data Science, serving 300+ students.</li>
         </ul>
     </details>
 
     <!-- ROLE: TCG -->
-     <details class="role">
+     <details class="role" data-short="TCG" data-tags="product software">
       <summary>
         <span class="date">oct 2026 - now</span>
         <span class="role-title"><span class="role-name">Technical Associate</span>
-        <span class="org">Triton Consulting Group</span></span></summary>
+        <span class="org">Triton Consulting Group</span><span class="tags"><span class="ftag" data-tag="product"><span class="dot"></span>product</span><span class="ftag" data-tag="software"><span class="dot"></span>software</span></span></span></summary>
         <ul class="bullets">
             <li>Co-led scoping for TCG’s application portal (used by 300+ applicants each application cycle) revamp as 1 of 3 Project Managers as a Technical Analyst.</li>
             <li>Translated a client Statement of Work into prioritized requirements and presented the initial roadmap to 10 analysts.</li>
@@ -94,11 +98,11 @@
     </details>
 
     <!-- ROLE: BASEMENT OPS & SPECIAL PROJECTS -->
-     <details class="role">
+     <details class="role" data-short="Basement" data-tags="community">
       <summary>
         <span class="date">mar 2026 - now</span>
         <span class="role-title"><span class="role-name">Operations &amp; Special Projects Assistant</span>
-        <span class="org">The Basement at UC San Diego</span></span></summary>
+        <span class="org">The Basement at UC San Diego</span><span class="tags"><span class="ftag" data-tag="community"><span class="dot"></span>community</span></span></span></summary>
         <ul class="bullets">
             <li>Coordinated logistics for 3 startup programs and its events, managing timelines and stakeholder communication across 26 founder teams.</li>
             <li>Streamlined mentor matching by building a Airtable tracking system, cutting manual scheduling work for 60+ student founders.</li>
@@ -106,11 +110,11 @@
     </details>
 
     <!-- ROLE: SPIS MENTOR -->
-     <details class="role">
+     <details class="role" data-short="SPIS" data-tags="community">
       <summary>
         <span class="date">jul - sep 2026</span>
         <span class="role-title"><span class="role-name">Computer Science &amp; Engineering SPIS Academic Mentor</span>
-        <span class="org">Computer Science &amp; Engineering, UC San Diego</span></span></summary>
+        <span class="org">Computer Science &amp; Engineering, UC San Diego</span><span class="tags"><span class="ftag" data-tag="community"><span class="dot"></span>community</span></span></span></summary>
         <ul class="bullets">
             <li>Selected as 1 of 16 mentors to mentor 50+ incoming CSE students, tutoring intro programming and full-stack development over 60+ hours.</li>
             <li>Ran web development walkthrough office hours for mixed-skill students, led 3 teams to ship a working full-stack app.</li>
@@ -118,11 +122,11 @@
     </details>
     
     <!-- ROLE: DS3 MARKETING LEAD -->
-     <details class="role">
+     <details class="role" data-short="DS3" data-tags="community">
       <summary>
         <span class="date">oct 2025 - jun 2026</span>
         <span class="role-title"><span class="role-name">DataHacks Marketing Lead</span>
-        <span class="org">Data Science Student Society (DS3)</span></span></summary>
+        <span class="org">Data Science Student Society (DS3)</span><span class="tags"><span class="ftag" data-tag="community"><span class="dot"></span>community</span></span></span></summary>
         <ul class="bullets">
             <li>Grew applications 225% YoY (800+) for a 400+ participant, $66K+ hackathon with 20+ sponsors.</li>
             <li>Led a 10-week social media growth campaign, coordinating weekly content and outreach across 20 teammates.</li>
@@ -130,11 +134,11 @@
     </details>
     
     <!-- ROLE: HDSI RESEARCH -->
-     <details class="role">
+     <details class="role" data-short="HDSI" data-tags="software">
       <summary>
         <span class="date">oct 2025 - jun 2026</span>
         <span class="role-title"><span class="role-name">Responsible Data Science Research Fellow</span>
-        <span class="org">Halıcıoğlu Data Science Institute, UC San Diego</span></span></summary>
+        <span class="org">Halıcıoğlu Data Science Institute, UC San Diego</span><span class="tags"><span class="ftag" data-tag="software"><span class="dot"></span>software</span></span></span></summary>
         <ul class="bullets">
             <li>Merged SAMHSA mental health facility data (654 CA facilities) with CA DOJ crime data (70 features) to study links between mental healthcare access and violent crime across counties, 2015–2024.</li>
             <li>Built choropleth maps and time-series in Python (pandas, Plotly) comparing facilities and violent crime per 100K residents, filtering out small counties and outliers for reliable rates.</li>
@@ -149,6 +153,6 @@
   <p class="footer-links"><a href="mailto:alp028@ucsd.edu">email</a><a href="https://www.linkedin.com/in/alice-park-seoyoung">linkedin ↗</a><a href="https://github.com/apalicepark">github ↗</a><a href="files/resume.pdf">resume ↗</a></p>
 </footer>
 </div>
-<script src="script.js?v=10"></script>
+<script src="script.js?v=12"></script>
 </body>
 </html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>About — Alice Park</title>
+<meta name="description" content="Alice (Seoyoung) Park: product manager and engineer studying Data Science and Design at UC San Diego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=24">
+</head>
+<body>
+<div class="layout">
+
+<!-- ============ SIDEBAR (same on every page) ============ -->
+<aside class="sidebar">
+  <div class="sb-top">
+    <a class="brand" href="./">alice park <span class="korean-sm" lang="ko">박서영</span></a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="sb-menu">menu</button>
+  </div>
+  <div class="sb-menu" id="sb-menu">
+    <p class="sb-bio">product manager and engineer studying data science and design at uc san diego.</p>
+    <nav class="sb-nav" aria-label="pages">
+      <a href="./">home</a>
+      <a href="experience">experiences 💻</a>
+      <a href="projects">projects 📁</a>
+      <a href="about" aria-current="page">about</a>
+      <a href="contact">contact 💌</a>
+    </nav>
+    <nav class="sb-links" aria-label="elsewhere">
+      <a href="mailto:alp028@ucsd.edu">email</a>
+      <a href="https://www.linkedin.com/in/alice-park-seoyoung">linkedin ↗</a>
+      <a href="https://github.com/apalicepark">github ↗</a>
+      <a href="files/resume.pdf">resume 📄 ↗</a>
+    </nav>
+  </div>
+</aside>
+
+<div class="wrap">
+<main>
+
+  <!--
+    how to edit this page:
+    - each tile is one <figure> block. the story in data-note="..." shows when someone hovers it
+    - photos go in images/ as love-01.jpg ... love-06.jpg
+    - write your bio between the <p class="prose"> and </p> tags
+  -->
+
+  <section class="page-title">
+    <h1>about</h1>
+    <p>everything i do when i am not building. hover over a photo for the story behind it.</p>
+  </section>
+
+  <!-- ============ THINGS I LOVE (photo tiles) ============ -->
+  <section class="tiles" aria-label="things i love">
+    <!-- ---------- 01 · specialty coffee ---------- -->
+    <figure class="tile love-pic" tabindex="0" data-note="i am a huge huge fan of specialty coffee and love exploring new beans from different coffee roasters + cafes! my most memorable recent sip has been the ethiopian anaerobic natural pourover at golden lantern coffee roasters @ laguna hills, ca.">
+      <img src="images/love-01.jpg" alt="specialty coffee" onerror="this.remove()">
+      <figcaption><span class="num">01</span> specialty coffee</figcaption>
+    </figure>
+    <!-- ---------- 02 · gaming with friends ---------- -->
+    <figure class="tile love-pic" tabindex="0" data-note="so much of my closest friendships & bonds in my life are from gaming circles + communities, ranging from discord servers (where we share our love for our fav games) to valorant 5stacks. currently, i've been playing through persona 3 reload (perfect rewind game with the most gorgeous ui and soundtrack!)">
+      <img src="images/love-02.jpg" alt="gaming with friends" onerror="this.remove()">
+      <figcaption><span class="num">02</span> gaming with friends</figcaption>
+    </figure>
+    <!-- ---------- 03 · journaling ---------- -->
+    <figure class="tile love-pic" tabindex="0" data-note="i've been journaling for over 7 years now and have now accumulated enough scribbled-full journals to fill up an entire bookshelf! you can find some pics of my journal spreads on my side journal/studygram archive: @bergamots_ :p">
+      <img src="images/love-03.jpg" alt="journaling" onerror="this.remove()">
+      <figcaption><span class="num">03</span> journaling</figcaption>
+    </figure>
+    <!-- ---------- 04 · lifting ---------- -->
+    <figure class="tile love-pic" tabindex="0" data-note="this is a pretty brand new hobby that i only picked up summer of 2026, however since then it's become a huge part of my life! i love how hands-y and active lifting is, and the adrenaline rush from pushing yourself harder and harder every lift (and watching the weights go up over time!!)">
+      <img src="images/love-04.jpg" alt="lifting" onerror="this.remove()">
+      <figcaption><span class="num">04</span> lifting</figcaption>
+    </figure>
+    <!-- ---------- 05 · tracking things ---------- -->
+    <figure class="tile love-pic" tabindex="0" data-note="i track everything i eat, play, game, watch, listen to, love, like, etc... something about lists and tracking everything that just itches my brain the right way. in fact, i love tracking so much that i'm building mixlist to put it all in one place.">
+      <img src="images/love-05.jpg" alt="tracking things" onerror="this.remove()">
+      <figcaption><span class="num">05</span> tracking things</figcaption>
+    </figure>
+    <!-- ---------- 06 · korean cuisine ---------- -->
+    <figure class="tile love-pic" tabindex="0" data-note="having grown up in seoul, south korea with my grandparents for the first 10 years of my life, i grew up eating my grandmother's homemade traditional korean meals that includes a lot of dishes + ingredients such as gosari or kongbiji that are less well known in the us. even when over 5800 miles apart, i still try to recreate her recipes & love cooking (and eating!) korean homemade meals any chance i get!">
+      <img src="images/love-06.jpg" alt="korean cuisine" onerror="this.remove()">
+      <figcaption><span class="num">06</span> korean cuisine</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ HELLO (casual bio + photo) ============ -->
+  <section id="hello" class="section reveal">
+    <div class="section-label"><h2>hello</h2></div>
+    <div class="section-body">
+      <div class="hello-text">
+        <p class="prose">
+          [the casual version of you: where you grew up, how you got into data science and product, what you're like outside of work.]
+        </p>
+        <p class="prose">
+          [what you're into lately: what you're playing, drinking, building, planning.]
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <p class="tooltip" id="tooltip" role="tooltip" hidden></p>
+</main>
+<footer class="site-footer">
+  <p>© 2026 alice park</p>
+</footer>
+</div>
+</div>
+<script src="script.js?v=15"></script>
+</body>
+</html>

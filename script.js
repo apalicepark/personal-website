@@ -1,5 +1,16 @@
 document.documentElement.classList.add("js");
 
+// 0) phones: the menu button opens and closes the sidebar links
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.getElementById("sb-menu");
+if (menuBtn && menu) {
+  menuBtn.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
+    menuBtn.textContent = open ? "close" : "menu";
+  });
+}
+
 // 1) fade sections in as they scroll into view
 const io = new IntersectionObserver((items) => {
   items.forEach((i) => {
@@ -19,7 +30,7 @@ if (roleBtn) {
   });
 }
 
-// 3) things i love: a note that follows the cursor over each photo
+// 3) about: a note that follows the cursor over each photo tile
 const tip = document.getElementById("tooltip");
 if (tip) {
   const place = (x, y) => {

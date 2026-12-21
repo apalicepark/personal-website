@@ -9,22 +9,36 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
-<div class="wrap">
-<header class="site-header">
-  <a class="brand" href="./">alice park</a>
-  <nav class="site-nav" aria-label="pages">
-    <a href="experience">experiences 💻</a>
-    <a href="projects">projects 📁</a>
-    <a href="things-i-love">things i l&lt;3ve</a>
-  </nav>
-  <div class="site-nav">
-    <a href="files/resume.pdf">resume 📄 ↗</a>
-    <a href="contact" aria-current="page">contact 💌 →</a>
+<div class="layout">
+
+<!-- ============ SIDEBAR (same on every page) ============ -->
+<aside class="sidebar">
+  <div class="sb-top">
+    <a class="brand" href="./">alice park <span class="korean-sm" lang="ko">박서영</span></a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="sb-menu">menu</button>
   </div>
-</header>
+  <div class="sb-menu" id="sb-menu">
+    <p class="sb-bio">product manager and engineer studying data science and design at uc san diego.</p>
+    <nav class="sb-nav" aria-label="pages">
+      <a href="./">home</a>
+      <a href="experience">experiences 💻</a>
+      <a href="projects">projects 📁</a>
+      <a href="about">about</a>
+      <a href="contact" aria-current="page">contact 💌</a>
+    </nav>
+    <nav class="sb-links" aria-label="elsewhere">
+      <a href="mailto:alp028@ucsd.edu">email</a>
+      <a href="https://www.linkedin.com/in/alice-park-seoyoung">linkedin ↗</a>
+      <a href="https://github.com/apalicepark">github ↗</a>
+      <a href="files/resume.pdf">resume 📄 ↗</a>
+    </nav>
+  </div>
+</aside>
+
+<div class="wrap">
 <main>
 <section class="page-title">
     <h1>contact</h1>
@@ -36,9 +50,9 @@
 </main>
 <footer class="site-footer">
   <p>© 2026 alice park</p>
-  <p class="footer-links"><a href="mailto:alp028@ucsd.edu">email</a><a href="https://www.linkedin.com/in/alice-park-seoyoung">linkedin ↗</a><a href="https://github.com/apalicepark">github ↗</a></p>
 </footer>
 </div>
-<script src="script.js?v=10"></script>
+</div>
+<script src="script.js?v=15"></script>
 </body>
 </html>
